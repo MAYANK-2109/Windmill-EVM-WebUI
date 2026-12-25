@@ -174,7 +174,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background text-foreground pt-32 pb-16 transition-colors duration-300"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background text-foreground pt-24 sm:pt-32 pb-12 sm:pb-16 transition-colors duration-300"
     >
       {/* Interactive Dot Grid Background with spherical cursor deflection */}
       <InteractiveDotGrid dotSpacing={32} baseDotRadius={1.25} />
@@ -192,7 +192,7 @@ export default function HeroSection() {
       </div>
 
       <motion.div
-        className="relative mx-auto max-w-4xl px-6 md:px-8 text-center flex flex-col items-center justify-center"
+        className="relative mx-auto w-full max-w-4xl px-4 sm:px-6 md:px-8 text-center flex flex-col items-center justify-center"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -200,7 +200,7 @@ export default function HeroSection() {
         {/* Heading */}
         <motion.h1
           variants={fadeSlideUp(0.1)}
-          className="font-sans text-3xl sm:text-5xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground max-w-3xl leading-[1.15] mb-6"
+          className="font-sans text-[clamp(1.5rem,8vw,1.875rem)] sm:text-5xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground max-w-3xl leading-[1.15] mb-6"
         >
           The Decentralized{' '}
           <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-r from-black via-neutral-700 to-neutral-500 dark:from-white dark:via-neutral-200 dark:to-neutral-400">
@@ -212,7 +212,7 @@ export default function HeroSection() {
         {/* Description */}
         <motion.p
           variants={fadeSlideUp(0.25)}
-          className="font-sans text-sm sm:text-base text-neutral-500 dark:text-neutral-400 max-w-xl leading-relaxed mb-10"
+          className="font-sans text-sm sm:text-base text-neutral-500 dark:text-neutral-400 max-w-sm sm:max-w-xl leading-relaxed mb-8 sm:mb-10"
         >
           A high-efficiency dynamic orderbook matching engine running entirely on-chain. Configure price slopes; let solvers settle automatically.
         </motion.p>
@@ -220,7 +220,7 @@ export default function HeroSection() {
         {/* CTAs */}
         <motion.div
           variants={fadeSlideUp(0.4)}
-          className="flex flex-col sm:flex-row gap-4 items-center justify-center mb-10 w-full sm:w-auto"
+          className="flex flex-col sm:flex-row gap-3 sm:gap-4 items-center justify-center mb-6 sm:mb-10 w-full sm:w-auto"
         >
           <Link
             href="/dashboard"
@@ -237,7 +237,7 @@ export default function HeroSection() {
         </motion.div>
 
         {/* Stats Panel */}
-        <motion.div variants={fadeSlideUp(0.55)} className="w-full mb-16">
+        <motion.div variants={fadeSlideUp(0.55)} className="w-full mb-8 sm:mb-16">
           <StatsPanel />
         </motion.div>
 
