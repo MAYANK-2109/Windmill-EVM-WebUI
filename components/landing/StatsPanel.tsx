@@ -80,7 +80,7 @@ export default function StatsPanel() {
   };
 
   return (
-    <div className="w-full flex flex-col items-center gap-6 mt-16 px-4">
+    <div className="w-full flex flex-col items-center gap-6 mt-8 sm:mt-16">
       {/* 3D Tilting Stats Card */}
       <div
         ref={cardRef}
@@ -90,16 +90,16 @@ export default function StatsPanel() {
           transform: 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)',
           transition: 'transform 0.1s ease-out, box-shadow 0.2s ease',
         }}
-        className="w-full max-w-4xl bg-white dark:bg-neutral-900 border border-neutral-100 dark:border-neutral-800 rounded-3xl p-6 sm:p-8 shadow-xl dark:shadow-2xl flex flex-col sm:flex-row items-center justify-between gap-6 sm:gap-4 select-none hover:shadow-2xl cursor-default transition-colors duration-300"
+        className="w-full max-w-4xl bg-white dark:bg-neutral-900 border border-neutral-100 dark:border-neutral-800 rounded-3xl p-4 sm:p-8 shadow-xl dark:shadow-2xl flex flex-col sm:flex-row items-center justify-between gap-4 select-none hover:shadow-2xl cursor-default transition-colors duration-300"
       >
         {STATS.map((stat, idx) => (
           <React.Fragment key={stat.label}>
             <div className="flex items-center gap-3 flex-1 sm:flex-auto justify-center min-w-0">
-              <div className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full ${stat.bgClass} ${stat.textClass}`}>
+              <div className={`flex h-10 w-10 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full ${stat.bgClass} ${stat.textClass}`}>
                 {renderStatIcon(stat.icon || '')}
               </div>
               <div className="min-w-0">
-                <span className="text-xl font-extrabold text-neutral-900 dark:text-white font-sans tracking-tight block whitespace-nowrap">
+                <span                 className="text-lg sm:text-xl font-extrabold text-neutral-900 dark:text-white font-sans tracking-tight block whitespace-nowrap">
                   {stat.value}
                 </span>
                 <span className="text-xs font-semibold text-neutral-400 dark:text-neutral-500">
